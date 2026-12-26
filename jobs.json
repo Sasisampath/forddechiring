@@ -1,0 +1,98 @@
+{
+  "lastChecked": "2026-12-26",
+  "verification": "Recent official search-indexed listings corroborated; live portal returned a blank page and individual application status and direct job URLs could not be confirmed.",
+  "jobs": [
+    {
+      "title": "AI Engineer (Data Scientist)",
+      "category": "AI & Data Science",
+      "experience": "4+ years (previously reported; unconfirmed)",
+      "workMode": "On-site",
+      "postingDate": "2026-12-23",
+      "skills": [
+        "LLMs",
+        "Machine Learning",
+        "RAG",
+        "Cloud AI"
+      ],
+      "description": "Develop and deploy AI applications using large language models, machine learning and retrieval-augmented generation.",
+      "location": "Chennai, Tamil Nadu",
+      "listingStatus": "recent-listing",
+      "sourceUrl": "https://apply.ford.com/en/sites/CX_1/jobs?asset_id=ADVOCACY_205_69b2d6ad7e0dfe5e3db4eb48&cpost_id=69e64d4ada484e13fd59e1da&post_id=19868039996&sn_type=TWITTER&user_id=665f7b6675600f38f5e2d16c",
+      "applicationUrl": null,
+      "portalUrl": "https://apply.ford.com/en/sites/CX_1/jobs"
+    },
+    {
+      "title": "Full Stack Data Engineer",
+      "category": "Data Engineering & Analytics",
+      "experience": "8+ years (previously reported; unconfirmed)",
+      "workMode": "On-site",
+      "postingDate": "2026-12-23",
+      "skills": [
+        "Google Cloud Platform",
+        "Python",
+        "SQL",
+        "ETL"
+      ],
+      "description": "Build and maintain scalable cloud data pipelines and analytics solutions.",
+      "location": "Chennai, Tamil Nadu",
+      "listingStatus": "recent-listing",
+      "sourceUrl": "https://apply.ford.com/en/sites/CX_1/jobs?lastSelectedFacet=POSTING_DATES&mode=zipcode&selectedPostingDatesFacet=30utm_medium",
+      "applicationUrl": null,
+      "portalUrl": "https://apply.ford.com/en/sites/CX_1/jobs"
+    },
+    {
+      "title": "VDI Engineer",
+      "category": "Infrastructure",
+      "experience": "Check official eligibility",
+      "workMode": "Hybrid",
+      "postingDate": "2026-12-23",
+      "skills": [
+        "Windows 365 Cloud PC",
+        "Citrix",
+        "Azure Virtual Desktop"
+      ],
+      "description": "Support and administer enterprise end-user computing environments.",
+      "location": "Chennai, Tamil Nadu",
+      "listingStatus": "recent-listing",
+      "sourceUrl": "https://apply.ford.com/en/sites/CX_1/jobs?lastSelectedFacet=POSTING_DATES&mode=zipcode&selectedPostingDatesFacet=30utm_medium",
+      "applicationUrl": null,
+      "portalUrl": "https://apply.ford.com/en/sites/CX_1/jobs"
+    },
+    {
+      "title": "Senior Power BI Developer",
+      "category": "Data Engineering & Analytics",
+      "experience": "Check official eligibility",
+      "workMode": "Hybrid",
+      "postingDate": "2026-12-22",
+      "skills": [
+        "Power BI",
+        "Google BigQuery",
+        "SQL",
+        "Data modelling"
+      ],
+      "description": "Build enterprise analytics, semantic models, dashboards and reporting solutions.",
+      "location": "Chennai, Tamil Nadu",
+      "listingStatus": "recent-listing",
+      "sourceUrl": "https://apply.ford.com/en/sites/CX_1/jobs?lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300002487990164&source=GoInhouse.com",
+      "applicationUrl": null,
+      "portalUrl": "https://apply.ford.com/en/sites/CX_1/jobs"
+    },
+    {
+      "title": "DES Project Manager",
+      "category": "Manufacturing",
+      "experience": "Check official eligibility",
+      "workMode": null,
+      "postingDate": "2026-12-25",
+      "skills": [
+        "Discrete Event Simulation",
+        "Siemens Tecnomatix Plant Simulation"
+      ],
+      "description": "Lead simulation efforts to optimise manufacturing throughput and material flow.",
+      "location": "Chennai, Tamil Nadu",
+      "listingStatus": "recent-listing",
+      "sourceUrl": "https://apply.ford.com/en/sites/CX_1/jobs?mode=location",
+      "applicationUrl": null,
+      "portalUrl": "https://apply.ford.com/en/sites/CX_1/jobs"
+    }
+  ]
+}
